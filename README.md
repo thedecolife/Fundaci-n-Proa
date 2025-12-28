@@ -1,1 +1,2 @@
-# Fundaci-n-Proa
+# Fundación-Proa
+Una bella casa de arquitectura italiana de fines del siglo XIX, de cara a la dársena que vio aparecer a los padres de las generaciones de argentinos que vendrían, es la sede de la Fundación Proa, una institución ya consolidada en el circuito de arte del país. Perteneciente a la Fundación Agostino y Enrico Rocca (el Grupo Techint respalda incondicionalmente a la entidad), la casona fue restaurada en 1996 por el estudio milanés Caruso Torricella con el fin de ser convertida en un centro de arte.
